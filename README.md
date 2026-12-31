@@ -1,11 +1,6 @@
 # 🔍 METAVEXIS
 ### Advanced Metadata Analysis & Digital Forensics Tool
 
-<p align="center">
-  **Inspect. Analyze. Understand.**
-</p>
-
-
 ---
 
 ## 📌 Overview
