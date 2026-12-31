@@ -5,16 +5,6 @@
   **Inspect. Analyze. Understand.**
 </p>
 
-<p align="center">
-  A Python-based desktop application designed to simplify metadata inspection and support digital forensic analysis through an intuitive graphical interface.
-</p>
-
-<p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-  ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-  ![Status](https://img.shields.io/badge/Status-Development-orange?style=for-the-badge)
-</p>
 
 ---
 
