@@ -1,2 +1,3 @@
-# The supplied imports are Python standard-library modules only.
-# Add third-party runtime packages only if the application actually needs them.
+pytest
+pytest-cov
+ruff
